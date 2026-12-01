@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks-index</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">STARBUCKS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+     </nav>
+    <!-- carrusel -->
+    <div id="carrusel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imagenes/baner1.jpg" alt="baner1">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/baner2.jpeg" alt="baner2">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/baner3.jpg" alt="baner3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+    <!-- presentacion -->
+    <div class="container text-center py-5">
+        <h1>BIENVENIDOS A STARBUCKS</h1>
+        <p class="card-text">Disfruta de tus bebidas preferidas y comparte tus momentos especiales con nosotros.</p>
+        <a href="nosotros.html" class="btn btn-success">Conoce nuestra historia!</a>
+    </div>
+    <!-- productos -->
+    <div class="container py-4">
+        <h2 class="text-center mb-4">NUESTROS PRODUCTOS</h2>
+        <div class="row">
+            <div class="col-4 mb-3">
+                <div class="card">
+                    <img src="imagenes/cafelate.jpg" class="card-img-top img-fluid" alt="cafelate">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Café Latte</h5>
+                        <p class="card-text">Café expreso combinado con leche</p>
+                        <a href="contactos.html" class="btn btn-success">Más información</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4 mb-3">
+                <div class="card">
+                    <img src="imagenes/frappuccino.jpg" class="card-img-top img-fluid" alt="frappuccino">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Frappuccino</h5>
+                        <p class="card-text">Una bebida fría y cremosa para disfrutar</p>
+                        <a href="contactos.html" class="btn btn-success">Más información</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4 mb-3">
+                <div class="card">
+                    <img src="imagenes/capuccino.jpg" class="card-img-top img-fluid" alt="capuccino">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Cappuccino</h5>
+                        <p class="card-text">Café expreso con leche y espuma</p>
+                        <a href="contactos.html" class="btn btn-success">Más información</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- pie de pagina -->
+            <footer class="bg-success text-white text-center py-3">
+        <p>Starbucks - Todos los derechos reservados</p>
+        <p>
+            <a href="https://www.instagram.com/starbuckspe/?hl=es" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/starbucksperu/?locale=es_LA" target="_blank"><i class="bi bi-facebook"></i></a>
+        </p>
+           </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>

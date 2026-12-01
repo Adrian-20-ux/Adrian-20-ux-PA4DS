@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks-contactos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- menu -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">STARBUCKS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+     </nav>
+     <!-- titulo -->
+      <div>
+        <h1 class="container text-center">CONTÁCTANOS</h1>
+        <p class="text-center">¿Tienes alguna consulta o sugerencia? Completa nuestro formulario y estaremos encantados de atenderte!</p>
+      </div>
+      <!-- formulario e info -->
+       <div class="container py-4">
+        <div class="row">
+            <div class="col-6 mb-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h2 class="text-center">ENVÍANOS UN MENSAJE</h2>
+                        <form>
+                            <label class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control mb-3" placeholder="Escribe tu nombre" required>
+                            <label class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control mb-3" placeholder="ejemplo@correo.com" required>
+                            <label class="form-label">Motivo de consulta</label>
+                            <select class="form-select mb-3" required>
+                                <option value="">Selecciona una opción</option>
+                                <option>Consulta general</option>
+                                <option>Reserva de mesa o evento</option>
+                                <option>Sugerencia</option>
+                                <option>Reclamo</option>
+                            </select>
+                            <label class="form-label">Mensaje:</label>
+                            <textarea class="form-control mb-3" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" required>
+                                <label class="form-check-label">Acepto términos y condiciones</label>
+                            </div>
+                            <button type="submit" class="btn btn-success">Enviar</button>
+                            <button type="reset" class="btn btn-secondary">Limpiar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- info de contacto -->
+             <div class="col-6 mb-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h2 class="text-center mb-4">INFORMACIÓN DE CONTACTO</h2>
+                        <p>Estamos preparados para atenderte en nuestro local y recibir tus pedidos!</p>
+                        <img src="imagenes/atencion.jpeg" alt="atencion">
+                        <p>
+                            <i class="bi bi-telephone-fill"></i>Teléfono: (01)505-5000
+                        </p>
+                        <p>
+                            <i class="bi bi-geo-alt-fill"></i>Dirección: Av Javier Prado Este, Lima, Perú
+                        </p>
+                        <p>
+                            <i class="bi bi-clock-fill"></i>Horario de atención: Lun - Vie 6:30 a. m  - 10:00 p. m. / Sab - Dom 7:00 a. m. - 10:30 p. m.
+                        </p>
+                    </div>
+                </div>
+             </div>
+        </div>
+       </div>
+       <!-- pie de pagina -->
+            <footer class="bg-success text-white text-center py-3">
+        <p>Starbucks - Todos los derechos reservados</p>
+        <p>
+            <a href="https://www.instagram.com/starbuckspe/?hl=es" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/starbucksperu/?locale=es_LA" target="_blank"><i class="bi bi-facebook"></i></a>
+        </p>
+           </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
